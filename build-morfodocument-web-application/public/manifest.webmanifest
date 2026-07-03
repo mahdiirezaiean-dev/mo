@@ -1,0 +1,21 @@
+{
+  "name": "MorfoDocument",
+  "short_name": "MorfoDocument",
+  "description": "Private client-side document management toolkit by Mohammad Mahdi Rezaeian.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "fa",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/morfo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
